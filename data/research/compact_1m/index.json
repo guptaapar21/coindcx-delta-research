@@ -15,6 +15,6 @@
     900,
     1800
   ],
-  "generated_utc": "2026-12-18T09:07:54.890122+00:00",
+  "generated_utc": "2026-12-18T12:59:13.846627+00:00",
   "note": "Compact history is retained as long-lived research data; raw websocket data lives in Actions artifacts/release archives. Longer forward-return labels are recalculated after merge so collector batch-boundary labels are not lost."
 }
