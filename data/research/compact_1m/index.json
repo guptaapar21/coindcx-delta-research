@@ -4,7 +4,8 @@
     "2026-09",
     "2026-10",
     "2026-11",
-    "2026-12"
+    "2026-12",
+    "2027-01"
   ],
   "epoch_key": "minute_epoch",
   "forward_label_horizons_seconds": [
@@ -15,6 +16,6 @@
     900,
     1800
   ],
-  "generated_utc": "2026-12-23T03:35:00.577203+00:00",
+  "generated_utc": "2027-01-01T01:46:22.502034+00:00",
   "note": "Compact history is retained as long-lived research data; raw websocket data lives in Actions artifacts/release archives. Longer forward-return labels are recalculated after merge so collector batch-boundary labels are not lost."
 }
